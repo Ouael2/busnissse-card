@@ -1,0 +1,22 @@
+.juice {
+    margin: auto;
+    background: rgb(49, 49, 103);
+    color: beige;
+    border-radius: 15px;
+    padding: 20px 20px;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    border-bottom: 10px solid #5682B1;
+}
+
+.font {
+    color: #FFE8DB;
+    margin: 5px 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.imgg {
+    width: 150px;
+}
